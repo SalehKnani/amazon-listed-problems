@@ -1,0 +1,15 @@
+# Backend
+backend/amazon-todo/target/
+backend/amazon-todo/data/
+
+# Frontend
+frontend/amazon-ui/node_modules/
+frontend/amazon-ui/dist/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
